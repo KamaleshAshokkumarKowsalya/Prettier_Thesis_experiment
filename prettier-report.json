@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-03-30T09:01:14.740Z",
+  "cwd": "/Users/sujai/Desktop/Prettier/netflix-clone",
+  "prettierVersionCommand": "npx prettier --version",
+  "checkCommand": "npx prettier . --check",
+  "listDifferentCommand": "npx prettier . --list-different",
+  "check": {
+    "exitCode": 1,
+    "stdout": "Checking formatting...\n",
+    "stderr": "[warn] src/App.css\n[warn] src/App.tsx\n[warn] src/components/HeroBanner.tsx\n[warn] src/components/MovieRow.jsx\n[warn] src/data/movies.js\n[warn] src/main.tsx\n[warn] src/types.ts\n[warn] tsconfig.json\n[warn] vite.config.ts\n[warn] Code style issues found in 9 files. Run Prettier with --write to fix.\n"
+  },
+  "listDifferent": {
+    "exitCode": 1,
+    "stdout": "src/App.css\nsrc/App.tsx\nsrc/components/HeroBanner.tsx\nsrc/components/MovieRow.jsx\nsrc/data/movies.js\nsrc/main.tsx\nsrc/types.ts\ntsconfig.json\nvite.config.ts\n",
+    "stderr": "",
+    "files": [
+      "src/App.css",
+      "src/App.tsx",
+      "src/components/HeroBanner.tsx",
+      "src/components/MovieRow.jsx",
+      "src/data/movies.js",
+      "src/main.tsx",
+      "src/types.ts",
+      "tsconfig.json",
+      "vite.config.ts"
+    ]
+  },
+  "summary": {
+    "checkPassed": false,
+    "unformattedFileCount": 9
+  },
+  "rawCombinedOutput": "Checking formatting...\n\n[warn] src/App.css\n[warn] src/App.tsx\n[warn] src/components/HeroBanner.tsx\n[warn] src/components/MovieRow.jsx\n[warn] src/data/movies.js\n[warn] src/main.tsx\n[warn] src/types.ts\n[warn] tsconfig.json\n[warn] vite.config.ts\n[warn] Code style issues found in 9 files. Run Prettier with --write to fix.\n"
+}
